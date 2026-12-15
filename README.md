@@ -8,3 +8,8 @@ Modular client-side Fabric mod for Minecraft 1.21.11 (Fabric Loader 0.20.1, Fabr
     ./gradlew build
 
 The jar is written to `build/libs/`. CI builds on every push and uploads the jars as an artifact.
+
+## Config
+
+Settings are saved to `config/sandboxqol.json` automatically (every few seconds when changed, and on exit).
+If the file cannot be parsed it is moved to `sandboxqol.json.bak` and defaults are used.
