@@ -13,3 +13,10 @@ The jar is written to `build/libs/`. CI builds on every push and uploads the jar
 
 Settings are saved to `config/sandboxqol.json` automatically (every few seconds when changed, and on exit).
 If the file cannot be parsed it is moved to `sandboxqol.json.bak` and defaults are used.
+
+## Controls
+
+- **Right Shift** opens and closes the ClickGUI (change `guiKey` in the config file).
+- Left click a feature to toggle it, right click to expand its settings, middle click to bind a key
+  (Backspace/Delete clears, Escape cancels).
+- Drag a panel header to move it, right click a header to collapse it, mouse wheel scrolls long panels.

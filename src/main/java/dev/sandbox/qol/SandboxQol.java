@@ -6,6 +6,8 @@ import dev.sandbox.qol.event.EventBus;
 import dev.sandbox.qol.event.Render3DEvent;
 import dev.sandbox.qol.event.TickEvent;
 import dev.sandbox.qol.feature.FeatureManager;
+import dev.sandbox.qol.gui.GuiController;
+import dev.sandbox.qol.hud.HudOverlay;
 import dev.sandbox.qol.input.KeyPoller;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
@@ -59,6 +61,8 @@ public final class SandboxQol implements ClientModInitializer {
         features = new FeatureManager(EVENTS);
         keys = new KeyPoller(EVENTS, features, settings);
         config = new ConfigManager(EVENTS, features, settings);
+        new GuiController(EVENTS, settings);
+        new HudOverlay(EVENTS, features, settings);
 
         ClientTickEvents.START_CLIENT_TICK.register(client -> EVENTS.post(TickEvent.Pre.INSTANCE));
         ClientTickEvents.END_CLIENT_TICK.register(client -> EVENTS.post(TickEvent.Post.INSTANCE));
