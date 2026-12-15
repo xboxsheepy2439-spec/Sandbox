@@ -1,0 +1,10 @@
+# Sandbox QoL
+
+Modular client-side Fabric mod for Minecraft 1.21.11 (Fabric Loader 0.20.1, Fabric API 0.141.7+1.21.11, Loom 1.14).
+
+## Build
+
+    gradle wrapper --gradle-version 9.2.0   # once, then commit the generated wrapper files
+    ./gradlew build
+
+The jar is written to `build/libs/`. CI builds on every push and uploads the jars as an artifact.

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "sandboxqol",
+  "version": "${version}",
+  "name": "Sandbox QoL",
+  "description": "Modular client-side quality-of-life, rendering and sandbox testing toolkit.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.sandbox.qol.SandboxQol"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "sandboxqol.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "minecraft": "1.21.11",
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}
